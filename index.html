@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helth - Fitness-first wellness tracker for iPhone. Log workouts, food, mood, habits and sleep, sync with Apple Health, and get a personalized plan from your Coach.">
+    <meta name="theme-color" content="#050E1F">
+    <title>Helth - Fitness-First Wellness Tracker</title>
+    <link rel="canonical" href="https://helthapp.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Helth - Fitness-First Wellness Tracker">
+    <meta property="og:description" content="Workouts, food, mood, habits and sleep in one app, with a personalized plan built from your own data.">
+    <meta property="og:url" content="https://helthapp.github.io/">
+    <meta property="og:image" content="https://helthapp.github.io/assets/logo.png">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-inner">
+            <a href="#top" class="nav-brand"><img src="assets/favicon.png" alt=""><span>Helth</span></a>
+            <ul class="nav-links">
+                <li class="nav-optional"><a href="#features">Features</a></li>
+                <li><a href="#support">Support</a></li>
+                <li><a href="#privacy">Privacy</a></li>
+                <li><a href="#terms">Terms</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+        <div class="container">
+            <div class="hero-content">
+                <img src="assets/logo.png" alt="Helth Logo" class="logo">
+                <h1 class="hero-title">Helth</h1>
+                <p class="hero-subtitle">Fitness-first wellness tracker</p>
+                <p class="hero-description">
+                    Train, eat, sleep and feel better, all in one place. Log workouts, food, mood and habits, sync with Apple Health, and get a weekly plan from your Coach that adapts to what you actually do.
+                </p>
+                <div class="app-badges">
+                    <!-- TODO: replace href with the App Store link once Helth is live -->
+                    <a href="#" class="app-badge" id="app-store-link" aria-label="Download Helth on the App Store">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.41 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.51 1.25-2.58-.03-.01-2.39-.92-2.41-3.64zM14.1 5.87c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.51 2.68-1.27z"/></svg>
+                        <span><small>Download on the</small><strong>App Store</strong></span>
+                    </a>
+                </div>
+                <p class="badge-note">For iPhone. Free to download, with optional Helth Premium.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏋️</div>
+                    <h3>Workout Tracking</h3>
+                    <p>Log sets, reps and weight with a fast workout logger, ready-made routines, exercise guides, personal records, strength tiers and a muscle heatmap that shows what you've trained.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥗</div>
+                    <h3>Food &amp; Nutrition</h3>
+                    <p>Search a large food library, scan barcodes, save meals and track calories, protein, carbs, fat and water against targets from a built-in calorie calculator.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Mind, Habits &amp; Sleep</h3>
+                    <p>Check in on your mood, keep a private journal, build daily habits and see your sleep, with streaks that keep you going.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Your Coach</h3>
+                    <p>Personalized recommendations from your own data: a weekly training plan, daily calorie and protein targets, and a weekly review of how it went. Built on published exercise and nutrition guidelines.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Apple Health Sync</h3>
+                    <p>One switch connects Helth to Apple Health, bringing in workouts, steps, sleep, heart rate and more, and saving the workouts, food and water you log.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Friends &amp; Challenges</h3>
+                    <p>Add friends by username, cheer on their workouts and streaks, and start friendly challenges. Sharing is your choice and can be turned off anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Helth</h2>
+            <div class="about-content">
+                <p>
+                    Helth is a fitness-first wellness tracker for iPhone. It brings your training, nutrition, mood, habits and sleep together so you can see how they affect each other, and turns that picture into a simple plan for the week ahead.
+                </p>
+                <p>
+                    The Coach in Helth is a rule-based recommendation engine. It looks at the goals you set and the data you log (and, if you choose, your Apple Health data) and builds a training plan and nutrition targets based on published guidelines from organizations such as the American College of Sports Medicine and the World Health Organization. It is not a chatbot and not a human coach, and it does not give medical advice. Its sources are listed under <a href="#sources">Sources &amp; Citations</a>.
+                </p>
+                <p>
+                    Helth is free to use, with ads. Helth Premium removes ads and unlocks the full Coach plan and premium features such as progress photos.
+                </p>
+                <div class="pricing-box">
+                    <strong>Helth Premium</strong>
+                    <p>
+                        $4.99 per month, or $29.99 per year with a 7-day free trial. Prices are in US dollars and may vary by country. Payment is charged to your Apple ID at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period, and your account is charged for renewal within 24 hours before the period ends. Any unused part of a free trial is forfeited when you purchase a subscription. You can manage or cancel your subscription anytime in your <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">App Store account settings</a>.
+                    </p>
+                </div>
+                <div class="disclaimer-box">
+                    <strong>⚠️ Health Notice</strong>
+                    <p>
+                        Helth is for general fitness and wellness information only. It is not a medical device and does not diagnose, treat, cure or prevent any disease. Calorie, protein, strength and sleep figures are estimates based on general formulas and may not fit your body or health needs. Talk to your doctor before starting a new exercise program or diet, especially if you are pregnant, have a medical condition or take medication. Stop exercising and seek medical help if you feel pain, dizziness or shortness of breath.
+                    </p>
+                    <p>
+                        If you are struggling with your mental health or thinking about harming yourself, please contact local emergency services, or in the US call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support" id="support">
+        <div class="container">
+            <h2 class="section-title">Support</h2>
+            <div class="support-content">
+                <div class="contact-card">
+                    <p>Questions, bugs or feedback? Email us and we'll get back to you, usually within 2 business days.</p>
+                    <a href="mailto:the.helth.app@gmail.com">the.helth.app@gmail.com</a>
+                </div>
+
+                <div class="faq">
+                    <details>
+                        <summary>How do I delete my account?</summary>
+                        <p>You can delete your account and all of its data from inside the app:</p>
+                        <ol>
+                            <li>Open Helth and go to your Profile.</li>
+                            <li>Scroll down and tap <strong>Delete Account</strong>.</li>
+                            <li>Enter your password to confirm.</li>
+                        </ol>
+                        <p>This permanently deletes your account, your synced data, your public profile, friend connections and activity, and the data stored on that device. It can't be undone. If you can't sign in, email us from the address on your account and we'll delete it for you. Deleting your account does not cancel an App Store subscription; cancel it in your App Store account settings.</p>
+                    </details>
+                    <details>
+                        <summary>How do I cancel or manage Helth Premium?</summary>
+                        <p>Subscriptions are handled by Apple. On your iPhone open <strong>Settings → [your name] → Subscriptions → Helth</strong>, or visit your <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">App Store subscriptions page</a>. Cancel at least 24 hours before your renewal date to avoid being charged for the next period.</p>
+                    </details>
+                    <details>
+                        <summary>I already paid. How do I restore my purchase?</summary>
+                        <p>Sign in to the same Apple ID you subscribed with, open your Profile (or the Premium screen) in Helth and tap <strong>Restore Purchases</strong>. For refunds, use Apple's <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">Report a Problem</a> page; Apple handles all refunds.</p>
+                    </details>
+                    <details>
+                        <summary>How do I connect or disconnect Apple Health?</summary>
+                        <p>Turn <strong>Sync with Apple Health</strong> on or off in your Profile. To change exactly which data Helth can read or write, open the Health app on your iPhone, tap your profile picture, then <strong>Apps → Helth</strong>. Helth never uses Apple Health data for advertising.</p>
+                    </details>
+                    <details>
+                        <summary>How do I stop sharing my activity with friends?</summary>
+                        <p>In your Profile, turn off sharing activity with friends. Your workouts, achievements and streak milestones will no longer be posted to your friends' feeds. You can also remove friends at any time.</p>
+                    </details>
+                    <details>
+                        <summary>Can I get a copy of my data?</summary>
+                        <p>Yes. Email <a href="mailto:the.helth.app@gmail.com">the.helth.app@gmail.com</a> from the address on your account and we'll send you a copy of the data stored with your account.</p>
+                    </details>
+                    <details>
+                        <summary>Why am I seeing ads, and how do I turn off personalized ads?</summary>
+                        <p>The free version of Helth shows ads from Google AdMob. Ads are personalized only if you allow tracking when asked. You can change this anytime in <strong>iPhone Settings → Privacy &amp; Security → Tracking</strong>. Helth Premium removes ads entirely.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Policy Section -->
+    <section class="privacy" id="privacy">
+        <div class="container">
+            <h2 class="section-title">Privacy Policy</h2>
+            <div class="privacy-content">
+                <p class="last-updated"><strong>Last Updated:</strong> December 7, 2026</p>
+
+                <h3>Introduction</h3>
+                <p>
+                    Helth ("we," "our," or "us") respects your privacy. This Privacy Policy explains what information the Helth iPhone app ("the App") collects, how we use it, who we share it with, and the choices you have. By using the App, you agree to this Policy.
+                </p>
+                <p>
+                    <strong>In short:</strong> we collect only what the App needs to work, we never sell your personal information, and we never use your health data (including Apple Health data) for advertising.
+                </p>
+
+                <h3>Information We Collect</h3>
+
+                <h4>Account Information</h4>
+                <p>When you create an account, we collect:</p>
+                <ul>
+                    <li>Email address and password (your password is handled by Firebase Authentication; we never see or store it)</li>
+                    <li>Username and display name</li>
+                    <li>An optional profile photo, which you choose from your photo library. It is resized and compressed to a small image before it is saved.</li>
+                </ul>
+
+                <h4>Profile and Goals</h4>
+                <p>To personalize your plan and targets, you may provide your sex, date of birth, height, weight, unit preference, fitness and weight goals, training schedule, available equipment and diet preferences.</p>
+
+                <h4>Health and Fitness Data You Log</h4>
+                <p>The App stores the information you enter, including:</p>
+                <ul>
+                    <li>Workouts, sets, reps, weights, routines and custom exercises</li>
+                    <li>Food, water, saved meals, custom foods and nutrition goals</li>
+                    <li>Mood check-ins, habits and habit logs</li>
+                    <li>Journal entries</li>
+                    <li>Achievements, streaks, Coach settings and app preferences (such as reminder times)</li>
+                </ul>
+
+                <h4>Apple Health (HealthKit)</h4>
+                <p>
+                    If you turn on <strong>Sync with Apple Health</strong>, and only for the data types you allow, the App reads workouts, steps, active and resting energy, exercise minutes, distance, sleep, heart rate, resting heart rate, heart rate variability, VO2 max, mindful minutes, sex, date of birth, height, weight, body fat, and food and water logged by other apps. It writes the workouts you log (type, time and distance) and the food and water you log (calories, protein, carbs and fat) to Apple Health.
+                </p>
+                <p>
+                    Apple Health data is used only to provide the App's health and fitness features, such as your dashboard, Coach plan, calorie targets and progress. Some of it (for example calories or heart rate attached to a workout you logged, or your height and weight) may be saved with your Helth account so it is available on your other devices. We <strong>do not</strong> use Apple Health data for advertising or marketing, we do not sell it, we do not share it with third parties except our cloud provider as described below, and we do not store it in iCloud. You can turn off access at any time in the Health app.
+                </p>
+
+                <h4>Progress Photos</h4>
+                <p>Progress photos (a Premium feature) are stored only on your device, encrypted while your phone is locked. They are never uploaded to our servers.</p>
+
+                <h4>Camera and Photos</h4>
+                <p>The camera is used only to scan food barcodes; images are not saved or uploaded. Photo library access is used only when you choose a profile picture or progress photo.</p>
+
+                <h4>Friends and Social Features</h4>
+                <p>
+                    Your username, display name, profile photo and streaks form a public profile that other Helth users can see when they search for you or are your friends. If you choose to share activity with friends, your workouts, achievements and streak milestones are shown in your friends' activity feeds, along with any reactions. Friend requests and challenges you create are stored so both people can see them.
+                </p>
+
+                <h4>Advertising Data</h4>
+                <p>
+                    The free version of the App shows ads through Google AdMob. AdMob may collect device information, an advertising identifier (only if you allow tracking through Apple's App Tracking Transparency prompt), approximate location derived from your IP address, and ad interaction data. In the European Economic Area, the UK and Switzerland, we ask for your consent through Google's consent tool before ads are personalized. Ads are not shown to Helth Premium subscribers, and no health data is ever shared with AdMob.
+                </p>
+
+                <h4>Purchases</h4>
+                <p>Subscriptions are processed by Apple. We receive confirmation of your subscription status but never your payment details.</p>
+
+                <h4>Food Search</h4>
+                <p>When you search for a food or scan a barcode, the search text or barcode number is sent to Open Food Facts and the USDA FoodData Central database to find matching foods. These requests do not include your name, email or account information.</p>
+
+                <h4>Information We Do Not Collect</h4>
+                <p>The App does not use analytics or tracking SDKs beyond AdMob, does not collect your precise location, contacts or browsing history, and does not read your messages.</p>
+
+                <h3>How We Use Your Information</h3>
+                <ul>
+                    <li>To create and secure your account</li>
+                    <li>To store your data and sync it across your devices</li>
+                    <li>To calculate your targets, build your Coach plan and show your progress</li>
+                    <li>To provide friends, activity feed and challenge features you choose to use</li>
+                    <li>To send reminders you turn on (these are local notifications scheduled on your device)</li>
+                    <li>To show ads in the free version and to verify Premium subscriptions</li>
+                    <li>To respond to support requests and keep the App safe and working</li>
+                </ul>
+                <p>We do not sell your personal information, and we do not use it to make decisions that have legal or similarly significant effects on you.</p>
+
+                <h3>Data Storage and Security</h3>
+                <p>
+                    Your account and synced data are stored with Google Firebase (Firebase Authentication and Cloud Firestore), which encrypts data in transit and at rest. Access rules ensure that only you can read your private data; other users can see only your public profile and the activity you choose to share. A copy of your data is also kept on your device so the App works offline. No method of storage or transmission is 100% secure, but we work to protect your information.
+                </p>
+
+                <h3>Data Retention</h3>
+                <p>
+                    We keep your data for as long as your account exists. When you delete your account, your account, synced records, public profile, friend connections, activity and challenges are deleted from our systems, and the data stored on that device is removed. Data you wrote to Apple Health stays in Apple Health and can be deleted in the Health app.
+                </p>
+
+                <h3>Third-Party Services</h3>
+
+                <h4>Google Firebase</h4>
+                <p>Firebase Authentication manages sign-in. Cloud Firestore stores your account and synced data. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+                <h4>Google AdMob</h4>
+                <p>Used to show ads in the free version. See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+                <h4>Apple</h4>
+                <p>Apple Health, App Store purchases and notifications are provided by Apple. See the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+
+                <h4>Open Food Facts and USDA FoodData Central</h4>
+                <p>Public food databases used for food search. See <a href="https://world.openfoodfacts.org/privacy" target="_blank" rel="noopener">Open Food Facts Privacy</a> and <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA FoodData Central</a>.</p>
+
+                <h3>Your Rights and Choices</h3>
+                <p>You can:</p>
+                <ul>
+                    <li><strong>Access and edit:</strong> view and change your data in the App at any time</li>
+                    <li><strong>Delete:</strong> delete your account and all associated data in Profile → Delete Account</li>
+                    <li><strong>Export:</strong> request a copy of your data by emailing us</li>
+                    <li><strong>Control Apple Health:</strong> turn the sync off in the App, or change permissions in the Health app</li>
+                    <li><strong>Control sharing:</strong> stop sharing activity with friends, or remove friends</li>
+                    <li><strong>Opt out of personalized ads:</strong> deny or turn off tracking in iPhone Settings → Privacy &amp; Security → Tracking</li>
+                </ul>
+                <p>
+                    Depending on where you live (for example in the European Union, the UK or California), you may have additional rights, such as the right to know what personal information we hold, to correct it, to delete it, to object to or restrict certain processing, and to not be discriminated against for exercising these rights. Where the GDPR applies, we process your data to provide the service you request (contract), with your consent (Apple Health and personalized ads), and for our legitimate interests in keeping the App secure. To exercise any right, email us. We will respond within the time required by law.
+                </p>
+
+                <h3>Children's Privacy</h3>
+                <p>
+                    Helth is not directed to children under 13, and we do not knowingly collect personal information from children under 13 (or the minimum age required in your country). If you believe a child has given us personal information, contact us and we will delete it.
+                </p>
+
+                <h3>International Users</h3>
+                <p>Your information may be stored and processed in the United States or other countries where Google operates, which may have different data protection laws than your country.</p>
+
+                <h3>Changes to This Policy</h3>
+                <p>
+                    We may update this Privacy Policy from time to time. We will post the new version on this page and update the "Last Updated" date. For significant changes, we will also let you know in the App.
+                </p>
+
+                <h3>Contact Us</h3>
+                <p>If you have questions about this Privacy Policy or your data, contact us at:</p>
+                <p><strong>Email:</strong> <a href="mailto:the.helth.app@gmail.com">the.helth.app@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms of Service Section -->
+    <section class="privacy" id="terms">
+        <div class="container">
+            <h2 class="section-title">Terms of Service</h2>
+            <div class="privacy-content">
+                <p class="last-updated"><strong>Last Updated:</strong> December 7, 2026</p>
+
+                <h3>1. Acceptance of Terms</h3>
+                <p>
+                    By downloading, installing, accessing or using Helth ("the App"), you agree to these Terms of Service ("Terms") and to our <a href="#privacy">Privacy Policy</a>. If you do not agree, do not use the App. These Terms apply in addition to Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement</a> (the "Apple EULA"); if they conflict, these Terms control to the extent permitted by the Apple EULA.
+                </p>
+
+                <h3>2. Description of Service</h3>
+                <p>
+                    Helth is a fitness and wellness tracker. It lets you log workouts, food, water, mood, habits, journal entries and sleep, connect to Apple Health, connect with friends, and receive automated, rule-based recommendations ("the Coach") such as training plans and nutrition targets.
+                </p>
+
+                <h3>3. Not Medical Advice</h3>
+                <p>
+                    <strong>The App is for general informational and fitness purposes only.</strong> It is not a medical device and does not provide medical advice, diagnosis or treatment. Recommendations, targets and estimates (including calorie needs, protein targets, strength levels and sleep scores) are generated automatically from general formulas and published guidelines and may not be appropriate for you. Always consult a physician or other qualified health professional before starting any exercise, diet or weight-loss program, and never disregard or delay professional medical advice because of something in the App. You use the App and follow any recommendation at your own risk. If you think you may have a medical emergency, call your doctor or emergency services immediately.
+                </p>
+
+                <h3>4. Eligibility</h3>
+                <p>
+                    You must be at least 13 years old to use the App. If you are under the age of majority where you live, you may use the App only with the permission of a parent or legal guardian, who agrees to these Terms on your behalf.
+                </p>
+
+                <h3>5. Your Account</h3>
+                <p>
+                    You are responsible for keeping your login details secure and for all activity under your account. Provide accurate information and notify us of any unauthorized use. You may delete your account at any time in Profile → Delete Account.
+                </p>
+
+                <h3>6. Subscriptions and Payments</h3>
+                <p>
+                    The App is free to download and includes ads. Helth Premium is an optional auto-renewing subscription, offered monthly and yearly (the yearly plan may include a free trial). Current prices are shown in the App before you purchase.
+                </p>
+                <ul>
+                    <li>Payment is charged to your Apple ID account at confirmation of purchase.</li>
+                    <li>Your subscription automatically renews unless it is cancelled at least 24 hours before the end of the current period.</li>
+                    <li>Your account will be charged for renewal within 24 hours before the end of the current period, at the price of your plan.</li>
+                    <li>You can manage and cancel subscriptions in your App Store account settings after purchase.</li>
+                    <li>Any unused portion of a free trial is forfeited when you purchase a subscription.</li>
+                    <li>All billing and refunds are handled by Apple under its terms. We cannot issue refunds directly.</li>
+                </ul>
+
+                <h3>7. User Content and Conduct</h3>
+                <p>
+                    You keep ownership of the content you add, such as your logs, journal entries, usernames, display names and photos ("User Content"). You give us a limited license to store, process and display your User Content only as needed to run the App (for example, showing your public profile and shared activity to your friends). You agree not to:
+                </p>
+                <ul>
+                    <li>Use a username, display name or photo that is offensive, misleading, infringing or impersonates someone else</li>
+                    <li>Harass, threaten or abuse other users</li>
+                    <li>Attempt to access other users' accounts or data, or interfere with the App or its servers</li>
+                    <li>Reverse engineer, scrape or misuse the App or its data, except as permitted by law</li>
+                    <li>Use the App for any unlawful purpose</li>
+                </ul>
+                <p>We may remove content or suspend accounts that break these rules. To report a user or content, email us.</p>
+
+                <h3>8. Third-Party Services and Data</h3>
+                <p>
+                    The App works with third-party services such as Apple Health, Apple's App Store, Google Firebase, Google AdMob, Open Food Facts and USDA FoodData Central. Your use of them is subject to their own terms and privacy policies. Food and nutrition information from third-party databases may be incomplete or inaccurate; check product labels when accuracy matters, especially for allergies.
+                </p>
+
+                <h3>9. Intellectual Property</h3>
+                <p>
+                    The App, including its design, text, graphics, exercise guides and software, is owned by Helth or its licensors and is protected by law. You receive a personal, non-exclusive, non-transferable, revocable license to use the App on Apple devices you own or control, as permitted by the Apple EULA.
+                </p>
+
+                <h3>10. Disclaimer of Warranties</h3>
+                <p>
+                    THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED OR ERROR-FREE, THAT DATA WILL NEVER BE LOST, OR THAT ANY RESULT, ESTIMATE OR RECOMMENDATION WILL BE ACCURATE OR ACHIEVE ANY PARTICULAR HEALTH OR FITNESS OUTCOME.
+                </p>
+
+                <h3>11. Limitation of Liability</h3>
+                <p>
+                    TO THE FULLEST EXTENT PERMITTED BY LAW, HELTH AND ITS OWNERS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR ANY PERSONAL INJURY, ILLNESS, LOSS OF DATA OR LOSS OF PROFITS, ARISING FROM YOUR USE OF THE APP OR RELIANCE ON ANY INFORMATION OR RECOMMENDATION IN IT. OUR TOTAL LIABILITY FOR ANY CLAIM WILL NOT EXCEED THE AMOUNT YOU PAID US FOR THE APP IN THE 12 MONTHS BEFORE THE CLAIM, OR US$50, WHICHEVER IS GREATER. Some jurisdictions do not allow certain limitations, so some of these may not apply to you.
+                </p>
+
+                <h3>12. Indemnification</h3>
+                <p>
+                    You agree to indemnify and hold harmless Helth and its owners from any claims, damages, losses and expenses (including reasonable legal fees) arising from your misuse of the App, your User Content or your violation of these Terms.
+                </p>
+
+                <h3>13. Termination</h3>
+                <p>
+                    You may stop using the App and delete your account at any time. We may suspend or terminate your access if you violate these Terms or if we stop offering the App. Sections that by their nature should survive termination (such as disclaimers and limitations of liability) will survive.
+                </p>
+
+                <h3>14. Changes to the App and Terms</h3>
+                <p>
+                    We may update the App and these Terms from time to time. We will post changes on this page and update the "Last Updated" date, and for significant changes we will let you know in the App. Continuing to use the App after changes take effect means you accept the updated Terms.
+                </p>
+
+                <h3>15. Apple-Specific Terms</h3>
+                <p>
+                    These Terms are between you and Helth, not Apple. Apple is not responsible for the App or its content, has no obligation to provide maintenance or support, and is not responsible for any product claims, intellectual property claims or legal compliance relating to the App. If the App fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any); Apple has no other warranty obligation. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you. You confirm that you are not located in a country subject to a US government embargo and are not on any US government list of prohibited or restricted parties.
+                </p>
+
+                <h3>16. Governing Law</h3>
+                <p>
+                    These Terms are governed by the laws of the United States and the state in which Helth's owner resides, without regard to conflict-of-law rules. Nothing in these Terms limits any rights you have under the consumer protection laws of your country of residence.
+                </p>
+
+                <h3>17. Severability and Entire Agreement</h3>
+                <p>
+                    If any part of these Terms is found unenforceable, the rest remains in effect. These Terms, together with the Privacy Policy and the Apple EULA, are the entire agreement between you and Helth regarding the App.
+                </p>
+
+                <h3>18. Contact Us</h3>
+                <p>If you have questions about these Terms, contact us at:</p>
+                <p><strong>Email:</strong> <a href="mailto:the.helth.app@gmail.com">the.helth.app@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sources Section -->
+    <section class="privacy" id="sources">
+        <div class="container">
+            <h2 class="section-title">Sources &amp; Citations</h2>
+            <div class="privacy-content">
+                <p class="last-updated">The Coach, calorie calculator, strength tiers and sleep score in Helth are based on the following published research and guidelines.</p>
+
+                <h3>Calories and Nutrition</h3>
+                <ul>
+                    <li>Mifflin MD, St Jeor ST, et al. "A new predictive equation for resting energy expenditure in healthy individuals." <em>American Journal of Clinical Nutrition</em> 1990;51(2):241–247. <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/2305711/</a></li>
+                    <li>Jäger R, et al. "International Society of Sports Nutrition Position Stand: protein and exercise." <em>Journal of the International Society of Sports Nutrition</em> 2017;14:20. <a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/28642676/</a></li>
+                    <li>Morton RW, et al. "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults." <em>British Journal of Sports Medicine</em> 2018;52(6):376–384. <a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/28698222/</a></li>
+                    <li>U.S. Department of Agriculture and U.S. Department of Health and Human Services. <em>Dietary Guidelines for Americans, 2020–2025</em>. <a href="https://www.dietaryguidelines.gov/" target="_blank" rel="noopener">https://www.dietaryguidelines.gov/</a></li>
+                    <li>National Academies of Sciences, Engineering, and Medicine. <em>Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate</em>. 2005. <a href="https://nap.nationalacademies.org/catalog/10925" target="_blank" rel="noopener">https://nap.nationalacademies.org/catalog/10925</a></li>
+                </ul>
+
+                <h3>Exercise and Training Plans</h3>
+                <ul>
+                    <li>American College of Sports Medicine. "Progression models in resistance training for healthy adults." <em>Medicine &amp; Science in Sports &amp; Exercise</em> 2009;41(3):687–708. <a href="https://pubmed.ncbi.nlm.nih.gov/19204579/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/19204579/</a></li>
+                    <li>Garber CE, et al. "Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults." <em>Medicine &amp; Science in Sports &amp; Exercise</em> 2011;43(7):1334–1359. <a href="https://pubmed.ncbi.nlm.nih.gov/21694556/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/21694556/</a></li>
+                    <li>Schoenfeld BJ, Ogborn D, Krieger JW. "Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis." <em>Sports Medicine</em> 2016;46(11):1689–1697. <a href="https://pubmed.ncbi.nlm.nih.gov/27102172/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/27102172/</a></li>
+                    <li>Schoenfeld BJ, Ogborn D, Krieger JW. "Dose-response relationship between weekly resistance training volume and increases in muscle mass." <em>Journal of Sports Sciences</em> 2017;35(11):1073–1082. <a href="https://pubmed.ncbi.nlm.nih.gov/27433992/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/27433992/</a></li>
+                    <li>Bull FC, et al. "World Health Organization 2020 guidelines on physical activity and sedentary behaviour." <em>British Journal of Sports Medicine</em> 2020;54(24):1451–1462. <a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/33239350/</a></li>
+                    <li>Fragala MS, et al. "Resistance training for older adults: position statement from the National Strength and Conditioning Association." <em>Journal of Strength and Conditioning Research</em> 2019;33(8):2019–2052. <a href="https://pubmed.ncbi.nlm.nih.gov/31343601/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/31343601/</a></li>
+                    <li>Haff GG, Triplett NT (eds.). <em>Essentials of Strength Training and Conditioning</em>, 4th ed. National Strength and Conditioning Association. Human Kinetics, 2016.</li>
+                </ul>
+
+                <h3>Strength Estimates and Tiers</h3>
+                <ul>
+                    <li>Epley B. <em>Poundage Chart</em>. Boyd Epley Workout, Lincoln, NE, 1985 (estimated one-rep max formula).</li>
+                    <li>The Cooper Institute. <em>Physical Fitness Assessments and Norms for Adults and Law Enforcement</em>. Dallas, TX, 2013.</li>
+                    <li>van den Hoek D, et al. "Normative data for the squat, bench press and deadlift exercises in powerlifting: data from 809,986 competition entries." <em>Journal of Science and Medicine in Sport</em> 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/39060209/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/39060209/</a></li>
+                    <li>Dodds RM, et al. "Grip strength across the life course: normative data from twelve British studies." <em>PLoS One</em> 2014;9(12):e113637. <a href="https://pubmed.ncbi.nlm.nih.gov/25474696/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/25474696/</a></li>
+                    <li>Mitchell WK, et al. "Sarcopenia, dynapenia, and the impact of advancing age on human skeletal muscle size and strength; a quantitative review." <em>Frontiers in Physiology</em> 2012;3:260. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3429036/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC3429036/</a></li>
+                </ul>
+
+                <h3>Sleep</h3>
+                <ul>
+                    <li>Watson NF, et al. "Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society." <em>Sleep</em> 2015;38(6):843–844. <a href="https://pubmed.ncbi.nlm.nih.gov/26039963/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/26039963/</a></li>
+                </ul>
+
+                <h3>Food Data</h3>
+                <ul>
+                    <li>Open Food Facts, a free, open database of food products. <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">https://world.openfoodfacts.org/</a> (data available under the Open Database License)</li>
+                    <li>U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">https://fdc.nal.usda.gov/</a></li>
+                </ul>
+
+                <div class="disclaimer-box">
+                    <strong>⚠️ Medical Disclaimer</strong>
+                    <p>
+                        The information in Helth is for general fitness and wellness purposes only and is not a substitute for professional medical advice, diagnosis or treatment. Always seek the advice of your physician or another qualified health provider with any questions about a medical condition, diet or exercise program. Never disregard professional medical advice or delay seeking it because of something you read or calculated in this app.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#support">Support</a>
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#sources">Sources</a>
+                </div>
+                <p>&copy; 2026 Helth. All rights reserved.</p>
+                <p>Fitness-first wellness tracker.</p>
+                <p><a href="mailto:the.helth.app@gmail.com">the.helth.app@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
